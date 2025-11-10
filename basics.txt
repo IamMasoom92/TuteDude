@@ -1,0 +1,15 @@
+cmd
+>>  git config --global user.name "IamMasoom92"
+>>  git config --global user.email "mr.masoom.2006@gmail.com"
+>>  git config --global color.ui auto
+
+mandatory
+>>  git init
+>>  git remote add origin https://github.com/IamMasoom92/TuteDude.git
+
+>>  git pull origin main
+>>  git status
+>>  git add .
+>>  git status
+>>  git commit -m "commit message"
+>>  git push
